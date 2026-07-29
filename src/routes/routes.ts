@@ -23,6 +23,10 @@ export const router = createBrowserRouter([
         index: true
       }, 
       {
+        path: "categoria/:categoryId",
+        Component: CatalogPage,
+      },
+      {
         path: "producto/:id",
         Component: ProductDetailPage,
       },

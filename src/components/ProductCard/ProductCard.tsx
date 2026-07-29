@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import type { Product } from "../../types/Product";
 
 interface ProductCardProps {
@@ -5,10 +6,13 @@ interface ProductCardProps {
 }
 
 export default function ProductCard({ product }: ProductCardProps) {
-  return (
-    <article className="rounded-xl border shadow-md overflow-hidden">
 
-      <img
+
+  console.log(product);
+  return (
+    
+    <article className="rounded-xl border shadow-md overflow-hidden">
+      <img 
         src={product.image}
         alt={product.name}
         className="h-60 w-full object-cover"
@@ -24,9 +28,12 @@ export default function ProductCard({ product }: ProductCardProps) {
           ${product.price}
         </p>
 
-        <button>
+        <Link
+          to={`/producto/${product.id}`}
+          className="mt-4 inline-block rounded bg-slate-900 px-4 py-2 text-sm font-semibold text-white"
+        >
           Ver detalle
-        </button>
+        </Link>
 
       </div>
 
