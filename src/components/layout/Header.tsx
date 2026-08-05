@@ -11,10 +11,10 @@ export default function Header() {
             <nav className="flex flex-wrap items-center gap-4">
                 <NavLink to="/">Catalogo</NavLink>
                 <NavLink to="/categoria/Calzado">Calzado</NavLink>
-                <NavLink to="/categoria/indumentaria">Indumentaria</NavLink>
-                <NavLink to="/categoria/tecnologia">Tecnología</NavLink>
-                <NavLink to="/categoria/gaming">Gaming</NavLink>
-                <NavLink to="/categoria/accesorios">Accesorios</NavLink>
+                <NavLink to="/categoria/Indumentaria">Indumentaria</NavLink>
+                <NavLink to="/categoria/Tecnología">Tecnología</NavLink>
+                <NavLink to="/categoria/Gaming">Gaming</NavLink>
+                <NavLink to="/categoria/Accesorios">Accesorios</NavLink>
                 <CartWidget />
                 
             </nav>
