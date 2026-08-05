@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import ItemCount from "../components/ItemCount";
+import ItemCount from "../components/ItemContainer/itemCount/ItemCount";
 import { useCart } from "../context/CartProvider";
 
 import { getProductById } from "../services/productService";
@@ -48,9 +48,10 @@ export default function ProductDetailPage() {
   const availableStock = product.stock - quantityInCart;
 
   return (
+    
     <main className="grid gap-8 md:grid-cols-2">
       <img
-        src={product.image || "https://picsum.photos/700/700"}
+        src={`/images/${product.image}`}
         alt={product.name}
         className="aspect-square w-full rounded object-cover"
       />

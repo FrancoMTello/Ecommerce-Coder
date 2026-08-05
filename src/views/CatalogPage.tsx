@@ -1,6 +1,6 @@
 
 import { useParams } from "react-router-dom";
-import ProductGrid from "../components/productGrid/ProductGrid";
+import ProductGrid from "../components/product/productGrid/ProductGrid";
 import { useProducts } from "../hooks/useProducts";
 
 
