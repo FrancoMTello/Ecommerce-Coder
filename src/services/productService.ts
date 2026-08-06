@@ -25,13 +25,13 @@ export const getProducts = async (category?: string): Promise<Product[]>  => {
 
 export const getProductById = async (id: string): Promise<Product | null> => {
 
-  console.log("Buscando producto con ID:", id);
+
   const productRef = doc(db, "products", id);
 
   const snapshot = await getDoc(productRef);
 
 
-  console.log("¿Existe?", snapshot.exists());
+  snapshot.exists();
   if (!snapshot.exists()) return null;
 
   return {

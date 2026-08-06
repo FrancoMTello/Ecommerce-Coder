@@ -11,7 +11,6 @@ export default function CartItemRow({
   item,
   removeItem,
 }: CartItemRowProps) {
-    console.log(item.image);
   return (
     <tr className="border-b border-slate-100">
       <td className="py-4 pr-4">

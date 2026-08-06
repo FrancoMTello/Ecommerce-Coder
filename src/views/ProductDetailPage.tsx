@@ -20,7 +20,6 @@ export default function ProductDetailPage() {
 
     const loadProduct = async () => {
       try {
-        console.log("ID recibido desde la URL:", id);
         const data = await getProductById(id);
         setProduct(data);
       } catch (err) {
@@ -53,7 +52,7 @@ export default function ProductDetailPage() {
       <img
         src={`/images/${product.image}`}
         alt={product.name}
-        className="aspect-square w-full rounded object-cover"
+        className=" w-90  rounded object-cover"
       />
 
       <section className="flex flex-col gap-4">

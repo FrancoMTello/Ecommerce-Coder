@@ -29,7 +29,7 @@ export default function Cart() {
       </section>
     );
   }
-  console.log(cart);
+
 
   return (
     <section className="flex flex-col gap-6">

@@ -25,15 +25,15 @@ export default function Footer() {
               Inicio
             </Link>
 
-            <Link to="/categoria/tecnología" className="hover:text-white">
+            <Link to="/categoria/Tecnología" className="hover:text-white">
               Tecnología
             </Link>
 
-            <Link to="/categoria/indumentaria" className="hover:text-white">
+            <Link to="/categoria/Indumentaria" className="hover:text-white">
               Indumentaria
             </Link>
 
-            <Link to="/categoria/accesorios" className="hover:text-white">
+            <Link to="/categoria/Accesorios" className="hover:text-white">
               Accesorios
             </Link>
           </nav>
@@ -44,8 +44,8 @@ export default function Footer() {
           <h3 className="mb-3 font-semibold">Contacto</h3>
 
           <div className="flex flex-col gap-2 text-sm text-slate-400">
-            <p>📧 francomartintello@gmail.com</p>
-            <p>📞 +54 9 261 123-4567</p>
+            <p>francomartintello@gmail.com</p>
+            <p> +54 9 261 123-4567</p>
             <p>Mendoza, Argentina</p>
           </div>
         </section>
